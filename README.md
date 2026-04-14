@@ -6,7 +6,7 @@ Instead of telling a linear story, the project creates a subjective situation in
 
 ## Live Demo
 
-https://ihearthegaze02.netlify.app
+[Play the project on Netlify](https://ihearthegaze02.netlify.app)
 
 ## Project Overview
 
@@ -33,6 +33,17 @@ I was responsible for:
 - deployment
 
 The development process also involved **AI-supported workflows** for ideation, implementation support, debugging, and production.
+
+## Tools and Structure
+
+The project uses **Twine** as a foundational tool for interaction flow and narrative logic, combined with a web-based presentation layer for the final experience.
+
+Core elements of the project include:
+
+- narrative and interaction logic
+- click-based progression
+- timed audio events
+- web-based interface presentation
 
 ## Design Approach
 
@@ -62,11 +73,25 @@ This iterative refinement became a core part of the final experience.
 
 ## Tech / Format
 
+- Twine
 - HTML
 - CSS
 - JavaScript
 - audio assets
 - web deployment via Netlify
+
+## Assets and Copyright Notice
+
+This project is currently intended for **educational, experimental, and non-commercial presentation purposes only**.
+
+Some materials used in the prototype are based on third-party sources, including:
+
+- audio resources from Epic-related asset sources
+- interface imagery and screenshots based on Google Maps mobile views
+- additional visual materials from third-party copyrighted websites
+
+All third-party materials remain the property of their respective owners.  
+If needed for future public, commercial, or formal exhibition use, these materials should be replaced with fully original, licensed, or cleared assets.
 
 ## Presentation Context
 
@@ -80,6 +105,10 @@ Possible future extensions include:
 - more differentiated sound events
 - refined transitions between journey segments
 - expanded interaction branches
+
+## Screenshots
+
+You can add screenshots of the interface here.
 
 ## Author
 
